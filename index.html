@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유튜브 수익 측정기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>유튜브 수익 측정기</h1>
+        <div class="form-group">
+            <label for="views">조회수</label>
+            <input type="number" id="views" placeholder="조회수를 입력하세요">
+        </div>
+        <div class="form-group">
+            <label>영상 종류</label>
+            <div class="radio-group">
+                <input type="radio" id="long-form" name="video-type" value="long" checked>
+                <label for="long-form">일반 영상</label>
+                <input type="radio" id="shorts" name="video-type" value="shorts">
+                <label for="shorts">쇼츠 (Shorts)</label>
+            </div>
+        </div>
+        <div class="form-group" id="topic-group">
+            <label for="topic">영상 주제</label>
+            <select id="topic">
+                <option value="high">금융, 테크, 교육</option>
+                <option value="avg" selected>평균 (대부분의 채널)</option>
+                <option value="low">엔터테인먼트, 브이로그, 게임</option>
+            </select>
+        </div>
+        <button id="calculate-btn">수익 계산하기</button>
+        <div class="result">
+            <h2>예상 수익</h2>
+            <p id="result-text">여기에 결과가 표시됩니다.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
